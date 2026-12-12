@@ -1,2 +1,2 @@
 # java-practice
-java practice code
+This file is intended for practice purposes only.
